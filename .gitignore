@@ -1,0 +1,8 @@
+# Ignore IDE specific files
+.spyproject/
+
+# Ignore data folder (usually contains many images)
+data/
+
+# Ignore large model files
+*.h5
